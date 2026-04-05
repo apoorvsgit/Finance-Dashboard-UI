@@ -1,0 +1,166 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── App Shell Layout ── */
+#app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+#app-content {
+  flex: 1;
+  min-width: 0;
+  overflow-x: hidden;
+}
+
+@media (min-width: 768px) {
+  #app-layout {
+    flex-direction: row;
+  }
+}
+
+/* ── Sidebar ── */
+#sidebar-desktop {
+  display: none;
+  width: 200px;
+  flex-shrink: 0;
+  background: #0b1220;
+  color: white;
+  min-height: 100vh;
+  padding: 20px;
+  flex-direction: column;
+}
+
+#sidebar-mobile-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #0b1220;
+  color: white;
+  padding: 16px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+#sidebar-mobile-dropdown {
+  background: #0b1220;
+  color: white;
+  padding: 0 20px 16px;
+}
+
+@media (min-width: 768px) {
+  #sidebar-desktop {
+    display: flex;
+  }
+  #sidebar-mobile-bar {
+    display: none;
+  }
+  #sidebar-mobile-dropdown {
+    display: none !important;
+  }
+}
+
+/* ── Stat Cards ── */
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+@media (min-width: 1024px) {
+  .stat-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ── Charts Grid ── */
+.chart-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+@media (min-width: 640px) {
+  .chart-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .chart-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ── Insights Grid ── */
+.insights-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+@media (min-width: 1024px) {
+  .insights-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ── Summary Grid ── */
+.summary-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+@media (min-width: 768px) {
+  .summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ── Transactions ── */
+.tx-table { display: none; }
+.tx-cards  { display: flex; flex-direction: column; gap: 12px; }
+
+@media (min-width: 640px) {
+  .tx-table { display: block; }
+  .tx-cards  { display: none; }
+}
+
+/* ── Navbar ── */
+.navbar {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+@media (min-width: 640px) {
+  .navbar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+/* ── Dashboard Header ── */
+.dash-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+@media (min-width: 640px) {
+  .dash-header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
