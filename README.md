@@ -5,6 +5,8 @@ A personal finance dashboard built with React, Vite, and Tailwind CSS. Track you
 ![FinTrack Dashboard](https://img.shields.io/badge/React-18-blue?logo=react) ![Vite](https://img.shields.io/badge/Vite-5-purple?logo=vite) ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3-teal?logo=tailwindcss)
 
 ---
+##  Live Demo
+https://finance-dashboard-ui-two-ashen.vercel.app/
 
 ## Features
 
