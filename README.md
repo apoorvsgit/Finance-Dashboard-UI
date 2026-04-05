@@ -39,7 +39,7 @@ A personal finance dashboard built with React, Vite, and Tailwind CSS. Track you
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/apoorvsgit/fintrack.git
+git clone https://github.com/apoorvsgit/Finance-Dashboard-UI.git
 
 # 2. Navigate into the project
 cd fintrack
